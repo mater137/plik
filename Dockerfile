@@ -20,7 +20,7 @@ WORKDIR /go/src/github.com/root-gg/plik
 ARG CLIENT_TARGETS=""
 ENV CLIENT_TARGETS=$CLIENT_TARGETS
 
-ARG VERSION=""
+ARG VERSION="1.4.0"
 ENV VERSION=$VERSION
 
 # Add the source code ( see .dockerignore )
@@ -51,7 +51,7 @@ ENV TARGETARCH=$TARGETARCH
 ENV TARGETVARIANT=$TARGETVARIANT
 ENV CC=$CC
 
-ARG VERSION=""
+ARG VERSION="1.4.0"
 ENV VERSION=$VERSION
 
 # Add the source code ( see .dockerignore )
